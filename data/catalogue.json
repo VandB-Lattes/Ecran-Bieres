@@ -360,15 +360,6 @@
   "u": "https://www.vandb.fr/eshop/biere/baden-power-barley-wine-rhum-33cl"
  },
  {
-  "n": "Baden Power Imperial Stout Bourbon",
-  "b": "O'clock",
-  "c": "FR",
-  "s": "Imperial Stout",
-  "a": 10,
-  "d": "Bière blonde · brasserie O'clock",
-  "u": "https://www.vandb.fr/eshop/biere/baden-power-imperial-stout-bourbon-33cl"
- },
- {
   "n": "Balam",
   "b": "Mont Hardi",
   "c": "FR",
@@ -565,15 +556,6 @@
   "a": 4.8,
   "d": "Bière blonde · brasserie Bitburger",
   "u": "https://www.vandb.fr/eshop/biere/bitburger-50-cl"
- },
- {
-  "n": "Bixi",
-  "b": "Gross",
-  "c": "ES",
-  "s": "Pale Ale",
-  "a": 4.5,
-  "d": "Bière blonde · brasserie Gross",
-  "u": "https://www.vandb.fr/eshop/biere/bixi-44-cl"
  },
  {
   "n": "Blanche Combawa",
@@ -1041,7 +1023,7 @@
   "s": "Dark Ale",
   "a": 8.5,
   "d": "Bière brune · brasserie Het Anker",
-  "u": "https://www.vandb.fr/eshop/biere/carolus-classic-75-cl"
+  "u": "https://www.vandb.fr/eshop/biere/carolus-classic-33-cl"
  },
  {
   "n": "Carolus Tripel",
@@ -1051,6 +1033,15 @@
   "a": 9,
   "d": "Bière blonde · brasserie Het Anker",
   "u": "https://www.vandb.fr/eshop/biere/carolus-tripel-75cl"
+ },
+ {
+  "n": "Carte Blanche",
+  "b": "The Piggy Brewing Company",
+  "c": "FR",
+  "s": "Wheat Ale",
+  "a": 5,
+  "d": "Bière blanche · brasserie The Piggy Brewing Company",
+  "u": "https://www.vandb.fr/eshop/biere/carte-blanche-33-cl"
  },
  {
   "n": "Cat Soup",
@@ -1539,6 +1530,15 @@
   "u": "https://www.vandb.fr/eshop/biere/delirium-christmas-33-cl"
  },
  {
+  "n": "Délirium Hivernum",
+  "b": "Huyghe",
+  "c": "BE",
+  "s": "Amber Ale",
+  "a": 7,
+  "d": "Bière ambrée · brasserie Huyghe",
+  "u": "https://www.vandb.fr/eshop/biere/delirium-hivernum-33-cl"
+ },
+ {
   "n": "Delirium Nocturnum",
   "b": "Huyghe",
   "c": "BE",
@@ -1600,15 +1600,6 @@
   "a": 8,
   "d": "Bière blonde · brasserie Brewski",
   "u": "https://www.vandb.fr/eshop/biere/det-ar-sa-har-nu-33-cl"
- },
- {
-  "n": "Deus Brut Des Flandres",
-  "b": "Bosteels",
-  "c": "BE",
-  "s": "Strong Ale",
-  "a": 11.5,
-  "d": "Bière blonde · brasserie Bosteels",
-  "u": "https://www.vandb.fr/eshop/biere/deus-brut-des-flandres-75cl"
  },
  {
   "n": "Dionysos",
@@ -2241,6 +2232,15 @@
   "u": "https://www.vandb.fr/eshop/biere/gueuze-tilquin-a-lancienne-75-cl"
  },
  {
+  "n": "Guinness Extra Stout",
+  "b": "Saint James Gate",
+  "c": "IE",
+  "s": "Stout",
+  "a": 4.1,
+  "d": "Bière noire · brasserie Saint James Gate",
+  "u": "https://www.vandb.fr/eshop/biere/guinness-extra-stout-33-cl"
+ },
+ {
   "n": "Guinness Hop House 13 -",
   "b": "Saint James Gate",
   "c": "IE",
@@ -2428,15 +2428,6 @@
   "a": 5,
   "d": "Bière blonde · brasserie Brewdog",
   "u": "https://www.vandb.fr/eshop/biere/hazy-jane-33-cl"
- },
- {
-  "n": "Hazy Jet",
-  "b": "O'clock",
-  "c": "FR",
-  "s": "Neipa - Hazy IPA",
-  "a": 6.5,
-  "d": "Bière blonde · brasserie O'clock",
-  "u": "https://www.vandb.fr/eshop/biere/hazy-jet-33cl"
  },
  {
   "n": "Hazy Rider",
@@ -3042,6 +3033,15 @@
   "u": "https://www.vandb.fr/eshop/biere/la-corne-du-bois-des-pendus-triple-33-cl"
  },
  {
+  "n": "La Débauche - Red Tears",
+  "b": "La Débauche",
+  "c": "FR",
+  "s": "Aromatisée-fruitée",
+  "a": 5.7,
+  "d": "Bière rouge · brasserie La Débauche",
+  "u": "https://www.vandb.fr/eshop/biere/la-debauche-red-tears-33-cl"
+ },
+ {
   "n": "La Débauche IPA",
   "b": "La Débauche",
   "c": "FR",
@@ -3211,6 +3211,15 @@
   "a": 5.6,
   "d": "Bière blonde · brasserie Lancelot",
   "u": "https://www.vandb.fr/eshop/biere/lancelot-breizh-ale-33-cl"
+ },
+ {
+  "n": "Le Coup de Cloche d'Hiver",
+  "b": "Huyghe",
+  "c": "BE",
+  "s": "Amber Ale",
+  "a": 7.5,
+  "d": "Bière ambrée · brasserie Huyghe",
+  "u": "https://www.vandb.fr/eshop/biere/le-coup-de-cloche-d-hiver-33-cl"
  },
  {
   "n": "Lefort Brune",
@@ -3681,15 +3690,6 @@
   "u": "https://www.vandb.fr/eshop/biere/mang-shen-33-cl"
  },
  {
-  "n": "Mangoa",
-  "b": "Dogma",
-  "c": "RS",
-  "s": "Double IPA",
-  "a": 7.5,
-  "d": "Bière blonde · brasserie Dogma",
-  "u": "https://www.vandb.fr/eshop/biere/mangoa-33-cl"
- },
- {
   "n": "Maredsous 10 Triple",
   "b": "Maredsous",
   "c": "BE",
@@ -3805,15 +3805,6 @@
   "a": 8,
   "d": "Bière blonde · brasserie METEOR",
   "u": "https://www.vandb.fr/eshop/biere/meteor-triple-33cl"
- },
- {
-  "n": "Mexican Gose",
-  "b": "Brasserie Iron",
-  "c": "FR",
-  "s": "Gose",
-  "a": 6,
-  "d": "Bière rouge · brasserie Brasserie Iron",
-  "u": "https://www.vandb.fr/eshop/biere/mexican-gose-33cl"
  },
  {
   "n": "Mick Lager",
@@ -4200,7 +4191,7 @@
   "s": "Witbier",
   "a": 4.5,
   "d": "Bière blanche · brasserie Mont Hardi",
-  "u": "https://www.vandb.fr/eshop/biere/mont-hardi-blanche-75-cl"
+  "u": "https://www.vandb.fr/eshop/biere/mont-hardi-blanche-33-cl"
  },
  {
   "n": "Mont Hardi Blonde",
@@ -4248,13 +4239,22 @@
   "u": "https://www.vandb.fr/eshop/biere/mont-hardi-hiver-75-cl"
  },
  {
+  "n": "Mont Hardi Hiver 7,5%",
+  "b": "Mont Hardi",
+  "c": "FR",
+  "s": "Ale",
+  "a": 7.5,
+  "d": "Bière blonde · brasserie Mont Hardi",
+  "u": "https://www.vandb.fr/eshop/biere/mont-hardi-hiver-7-5-33-cl"
+ },
+ {
   "n": "Mont Hardi IPA",
   "b": "Mont Hardi",
   "c": "FR",
   "s": "IPA",
   "a": 6,
   "d": "Bière blonde · brasserie Mont Hardi",
-  "u": "https://www.vandb.fr/eshop/biere/mont-hardi-ipa-33-cl"
+  "u": "https://www.vandb.fr/eshop/biere/mont-hardi-ipa-75-cl"
  },
  {
   "n": "Mont Hardi Okto",
@@ -4365,15 +4365,6 @@
   "u": "https://www.vandb.fr/eshop/biere/neck-oil-33-cl"
  },
  {
-  "n": "Nector",
-  "b": "Brasserie Iron",
-  "c": "FR",
-  "s": "Pale Ale",
-  "a": 5.5,
-  "d": "Bière blonde · brasserie Brasserie Iron",
-  "u": "https://www.vandb.fr/eshop/biere/nector-33cl"
- },
- {
   "n": "Néo Nova",
   "b": "Mont Hardi",
   "c": "FR",
@@ -4447,12 +4438,12 @@
  },
  {
   "n": "Nouveauté",
-  "b": "Saint Feuillien",
-  "c": "BE",
-  "s": "Strong Ale",
-  "a": 9.5,
-  "d": "Bière blonde · brasserie Saint Feuillien",
-  "u": "https://www.vandb.fr/eshop/biere/magnum-st-feuillien-grand-cru-2026-1-5-l"
+  "b": "Melusine",
+  "c": "FR",
+  "s": "Amber Ale",
+  "a": 5.6,
+  "d": "Bière ambrée · brasserie Melusine",
+  "u": "https://www.vandb.fr/eshop/biere/melusine-de-noel-33-cl"
  },
  {
   "n": "Nova",
@@ -5130,15 +5121,6 @@
   "u": "https://www.vandb.fr/eshop/biere/primator-weizen-50cl"
  },
  {
-  "n": "Printemps Perpetuel",
-  "b": "Fauve",
-  "c": "FR",
-  "s": "West Coast IPA",
-  "a": 6,
-  "d": "Bière blonde · brasserie Fauve",
-  "u": "https://www.vandb.fr/eshop/biere/printemps-perpetuel-44-cl"
- },
- {
   "n": "Proper Job",
   "b": "Saint Austell",
   "c": "GB",
@@ -5515,6 +5497,15 @@
   "a": 6.5,
   "d": "Bière blonde · brasserie Dupont",
   "u": "https://www.vandb.fr/eshop/biere/saison-dupont-33-cl"
+ },
+ {
+  "n": "Saison Dupont Dry Hop",
+  "b": "Dupont",
+  "c": "BE",
+  "s": "Saison",
+  "a": 6.5,
+  "d": "Bière blonde · brasserie Dupont",
+  "u": "https://www.vandb.fr/eshop/biere/saison-dupont-dry-hop-33-cl"
  },
  {
   "n": "Saison Surfine",
@@ -6228,15 +6219,6 @@
   "u": "https://www.vandb.fr/eshop/biere/thurn-taxis-weissbier-50cl"
  },
  {
-  "n": "Tim-ut",
-  "b": "O'clock",
-  "c": "FR",
-  "s": "Pale Ale",
-  "a": 5.5,
-  "d": "Bière blonde · brasserie O'clock",
-  "u": "https://www.vandb.fr/eshop/biere/tim-ut-33-cl"
- },
- {
   "n": "Tongerlo Blonde",
   "b": "Haacht",
   "c": "BE",
@@ -6244,6 +6226,15 @@
   "a": 6,
   "d": "Bière blonde · brasserie Haacht",
   "u": "https://www.vandb.fr/eshop/biere/tongerlo-blonde-75-cl"
+ },
+ {
+  "n": "Tongerlo Christmas",
+  "b": "Haacht",
+  "c": "BE",
+  "s": "Amber Ale",
+  "a": 7,
+  "d": "Bière ambrée · brasserie Haacht",
+  "u": "https://www.vandb.fr/eshop/biere/tongerlo-christmas-33-cl"
  },
  {
   "n": "Tongerlo Lux",
